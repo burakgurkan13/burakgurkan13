@@ -4,6 +4,8 @@
 
 I build practical web apps with Grok Build, from energy-sector tools for my family's company to apps for music practice and games.
 
+These projects are mostly automated: my own ideas, built largely by my Grok bots. The goal is to automate the whole path, from the first prompt to live releases in the app stores.
+
 ## Live apps
 
 | App | What it does | Live |
@@ -12,6 +14,13 @@ I build practical web apps with Grok Build, from energy-sector tools for my fami
 | **Takt** | Drum and practice metronome | [taktmetronome.vercel.app](https://taktmetronome.vercel.app) |
 | **Iris Move** | Gesture-controlled webcam games for fun, played with a fingertip, a blink or a head lean | [irismove.vercel.app](https://irismove.vercel.app) |
 | **Chalk** | Dart scoring counter | [chalk-darts.vercel.app](https://chalk-darts.vercel.app) |
+
+## Behind the projects
+
+- **MSGPOWER Pulse:** the aim is to grow it into a fully live product one day, with more information and data behind it.
+- **Takt:** comes from my passion for drumming, inspired by my girlfriend, who is a professional musician.
+- **Iris Move:** a reality check on whether everyday device sensors and simple models are enough to make genuinely fun games.
+- **Chalk:** I love playing darts and couldn't stand the poor dart counters in the app stores, so I built my own.
 
 ### More on Iris Move
 
