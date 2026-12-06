@@ -29,6 +29,12 @@ A public Booth of Türkiye's power and industrial plants, mapped by province and
 - **What it does:** Coverage is a nationwide map you can filter by sector and tap by province. Sectors shows operating plants and installed capacity, including a fuel and process picture, and keeps pipeline capacity separate from operating figures. Storage maps licences and pre-licences by province and generation source.
 - **Also in the Booth:** a Why us page for MSGPOWER, and a button into a password-locked private workspace.
 - **How it works:** an installable web app. A snapshot is cached on the device, so the Booth stays usable offline. The source label shown is MSGPOWER Fleet Watch.
+- **Private workspace:** tools for internal outage and fleet work, kept off the public Booth.
+  - Track outage notices, grouped incidents and maintenance needs, including ranked needs and upcoming overhaul windows. Notices can be tagged by component, cause and need, and split into faults and planned maintenance.
+  - Analysis reviews outages by plant type: recurring-fault patterns, the largest outages, and energy-impact estimates.
+  - Fleet and Wind fleet views show plant equipment, including a wind breakdown by turbine.
+  - Search the private fleet and open plant records, including working notes stored on those records.
+  - Private working data is kept on this device.
 
 ### More on Takt
 
@@ -66,3 +72,5 @@ A darts scorer for the pub, fast to tap and free of ads: [chalk-darts.vercel.app
 - **How it works:** add it to your home screen. It works offline, the screen stays awake while you play, and the leg is saved on this phone. A refresh will not wipe it. No account is required.
 
 Source code for these projects is kept private. Happy to share more on request.
+
+For the source code or more details, reach out via my GitHub profile or X.
