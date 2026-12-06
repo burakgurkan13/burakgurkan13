@@ -15,11 +15,20 @@ I build practical web apps with Grok Build, from energy-sector tools for my fami
 
 ### More on Iris Move
 
-Iris Move turns your webcam into a game controller, right in the browser.
+Webcam games you play with a fingertip, a blink or a head lean, plus a live Mirror, right in the browser: [irismove.vercel.app](https://irismove.vercel.app).
 
-- **Gesture and face controls:** fingertip and hand gestures (pinch, open-palm swipe, fist vs open hand), blink detection and head lean, lift and duck, with keyboard or touch as a backup.
-- **Games:** Slice, Snake, Blink (flap by blinking), Conductor (your hand as the baton to Bizet's Habanera), Slap, Header, Troll Run and Present (palm-swipe slides, pinch to zoom).
-- **Mirror mode:** a live view of face mesh, iris and eye-gaze tracking, hands and full-body pose.
-- **Tech:** Google MediaPipe hand, face and pose tracking running on-device in the browser. No backend and no login, and camera frames stay on your device.
+- **How you play:** fingertip and hand gestures (pinch, open-palm swipe, fist versus open hand), blink, or a head lean, lift and duck, with keyboard or touch as a backup. Blink is the only eye control in the games. Gaze, head pose and body pose are shown in Mirror only.
+- **The nine modes:**
+  - **Mirror:** live face mesh, iris rings, a gaze ray, both hands and a body skeleton
+  - **Slice:** slash fruit with your index fingertip
+  - **Snake:** glide toward your fingertip, or point in four directions
+  - **Present:** your PDF or images; open palm, then swipe to turn; pinch to zoom
+  - **Blink:** close your eyes to flap
+  - **Conductor:** your hand is the baton, to Bizet's Habanera
+  - **Slap:** slap or punch targets; a fist hits harder
+  - **Header:** lean and lift to head a cross into the goal
+  - **Troll Run:** lean, duck and jump through a cart run and a forest
+- **Tech:** MediaPipe Tasks for hand, face and pose tracking, with self-hosted models, running in the browser.
+- **Privacy:** camera frames, imported slides and high scores stay on your device.
 
 Source code for these projects is kept private. Happy to share more on request.
