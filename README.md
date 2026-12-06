@@ -1,6 +1,8 @@
 # Hi, I'm Burak Gürkan
 
-Engineer and builder based in Budapest. I build practical web apps with Grok Build, from energy-sector tools for my family's company to apps for music practice and games.
+**Engineer and builder based in Budapest**
+
+I build practical web apps with Grok Build, from energy-sector tools for my family's company to apps for music practice and games.
 
 ## Live apps
 
