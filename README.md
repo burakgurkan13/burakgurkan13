@@ -22,6 +22,23 @@ These projects are mostly automated: my own ideas, built largely by my Grok bots
 - **Iris Move:** a reality check on whether everyday device sensors and simple models are enough to make genuinely fun games.
 - **Chalk:** I love playing darts and couldn't stand the poor dart counters in the app stores, so I built my own.
 
+### More on Pulse
+
+A public Booth of Türkiye's power and industrial plants, mapped by province and sector: [msgpower-pulse.vercel.app](https://msgpower-pulse.vercel.app).
+
+- **What it does:** Coverage is a nationwide map you can filter by sector and tap by province. Sectors shows operating plants and installed capacity, including a fuel and process picture, and keeps pipeline capacity separate from operating figures. Storage maps licences and pre-licences by province and generation source.
+- **Also in the Booth:** a Why us page for MSGPOWER, and a button into a password-locked private workspace.
+- **How it works:** an installable web app. A snapshot is cached on the device, so the Booth stays usable offline. The source label shown is MSGPOWER Fleet Watch.
+
+### More on Takt
+
+A practice metronome in the browser, with a Simple workspace and a Pro workspace: [taktmetronome.vercel.app](https://taktmetronome.vercel.app).
+
+- **What it does:** choose Simple or Pro, and switch later. Each workspace keeps its own settings. Tempo runs from 10 to 400 BPM.
+- **Simple:** tempo, meters and subdivisions.
+- **Pro:** rudiments, custom meters, a snare mix, practice methods (mute bars, random mute, accelerando, polyrhythm), and microphone listening.
+- **How it works:** both workspaces open in the browser with no account. Settings stay on this device.
+
 ### More on Iris Move
 
 Webcam games you play with a fingertip, a blink or a head lean, plus a live Mirror, right in the browser: [irismove.vercel.app](https://irismove.vercel.app).
@@ -39,5 +56,13 @@ Webcam games you play with a fingertip, a blink or a head lean, plus a live Mirr
   - **Troll Run:** lean, duck and jump through a cart run and a forest
 - **Tech:** MediaPipe Tasks for hand, face and pose tracking, with self-hosted models, running in the browser.
 - **Privacy:** camera frames, imported slides and high scores stay on your device.
+
+### More on Chalk
+
+A darts scorer for the pub, fast to tap and free of ads: [chalk-darts.vercel.app](https://chalk-darts.vercel.app).
+
+- **What it does:** X01 (301, 501, 701, or a custom start) and Cricket, for 1 to 4 named players. Cricket has standard and cut-throat scoring. X01 can be straight or double in, and straight or double out, with a race in legs and optional sets.
+- **Key features:** hold a number to score a double or treble. Checkout suggestions on X01. A Pub Cup mode: names in, a shuffled draw, and the winner moves on. English, Türkçe and Magyar, plus dark or light theme.
+- **How it works:** add it to your home screen. It works offline, the screen stays awake while you play, and the leg is saved on this phone. A refresh will not wipe it. No account is required.
 
 Source code for these projects is kept private. Happy to share more on request.
